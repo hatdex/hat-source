@@ -1,0 +1,85 @@
+{
+  "note": "Whole account data, discriminator included. Sizes are exact.",
+  "sizes": {
+    "config": 156,
+    "market": 280,
+    "position": 122,
+    "vault": 106,
+    "reserves": 118
+  },
+  "config": {
+    "fields": {
+      "version": 1,
+      "bump": 254,
+      "admin": "CCVJ2SbLJn2J7rKMbDM5DBxTnar8rdcRHZfyTVC6v6ZF",
+      "feeRecipient": "6Dx2VFu5RU1Z7MrCnvU3DQ4e5ZAKEqXw4wUU4C4g8iC5",
+      "tradeFeeBps": 100,
+      "defaultVirtualQuote": "30000000000",
+      "coinCount": "7"
+    },
+    "data": "9b0caae01efacc8201fea661efcacc0d84fdf7a16efa54708286595c3d837a643d4c73f10a49d251767a4d9b9f3d74679ba5a7d73b62859f1a908b56f79d1b79be96080d49209ea51fee640000ac23fc06000000070000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "market": {
+    "fields": {
+      "version": 1,
+      "bump": 253,
+      "mintBump": 252,
+      "baseVaultBump": 251,
+      "decimals": 6,
+      "tradeFeeBps": 100,
+      "coinId": "772a32303031045decdca5422a5d8ce9",
+      "mint": "AYg7tfHDw2yGYtCRge1htXQEr54LVzLE6S8SFS4W5SdC",
+      "creatorHat": "zXTgT2qRpMfNQ4MmbCn3rcEJooHaSj7LjNyqtRKW885",
+      "createdAt": "1795000000",
+      "createdSlot": "123456789",
+      "baseSupply": "1000000000000000",
+      "virtualQuote": "30000000000",
+      "baseReserve": "967906066536204",
+      "quoteReserve": "990000000",
+      "feesUnclaimed": "10000000",
+      "positionsCount": "3",
+      "tradesCount": "12",
+      "volumeQuote": "340282366920938463463",
+      "metadataHash": "0fa52566cd44d5e960857fbb36680d1caee82cce499a02ff67f4d3914779537b"
+    },
+    "data": "dbbed53700e3c69a01fdfcfb06006400772a32303031045decdca5422a5d8ce98dd66b503007a879a3ca7361f7be6f96b972c304d3983ec7fc9450b839f34f470ebc8c1f43733392f848c4576610c54fbff4ea5c1183f6ee63ca7f191450f6fec086fd6a0000000015cd5b07000000000080c6a47e8d030000ac23fc060000000c9745314e7003008033023b00000000809698000000000003000000000000000c00000000000000e7a0ab43d2d15d7212000000000000000fa52566cd44d5e960857fbb36680d1caee82cce499a02ff67f4d3914779537b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "position": {
+    "fields": {
+      "version": 1,
+      "bump": 250,
+      "mint": "AYg7tfHDw2yGYtCRge1htXQEr54LVzLE6S8SFS4W5SdC",
+      "hat": "zXTgT2qRpMfNQ4MmbCn3rcEJooHaSj7LjNyqtRKW885",
+      "baseAmount": "32093933463796",
+      "quoteCredit": "0",
+      "openedSlot": "123456790",
+      "updatedSlot": "123456800"
+    },
+    "data": "aabc8fe47a40f7d001fa8dd66b503007a879a3ca7361f7be6f96b972c304d3983ec7fc9450b839f34f470ebc8c1f43733392f848c4576610c54fbff4ea5c1183f6ee63ca7f191450f6fef4e88073301d0000000000000000000016cd5b070000000020cd5b070000000000000000000000000000000000000000"
+  },
+  "vault": {
+    "fields": {
+      "version": 1,
+      "bump": 249,
+      "admin": "CCVJ2SbLJn2J7rKMbDM5DBxTnar8rdcRHZfyTVC6v6ZF",
+      "operator": "6GYpEnGugFp9QQrGMEbu4S6VU2VrHRypxmFNAVKkTjAY"
+    },
+    "data": "d308e82b0298757701f9a661efcacc0d84fdf7a16efa54708286595c3d837a643d4c73f10a49d251767a4e461e95acf11123e9b48fd30aa7f6fdfafd652e4ddc5a54a9ebdd87de722f910000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "reserves": {
+    "fields": {
+      "version": 1,
+      "bump": 248,
+      "seq": "7",
+      "asOfSlot": "123456800",
+      "liabilitiesTotal": "990194321013",
+      "leafCount": 5,
+      "root": "2b31cd1fc68bc22746e1c392150fe7f911289f33c32c323988f05706b687d216",
+      "treasuryClaimed": "250000000",
+      "vaultLamports": "990500000000",
+      "publishedSlot": "123456812",
+      "publishedAt": "1795000600"
+    },
+    "data": "32e5e05f980b7b3401f8070000000000000020cd5b070000000075462e8ce6000000050000002b31cd1fc68bc22746e1c392150fe7f911289f33c32c323988f05706b687d21680b2e60e000000000091669ee60000002ccd5b07000000001889fd6a0000000000000000000000000000000000000000"
+  }
+}

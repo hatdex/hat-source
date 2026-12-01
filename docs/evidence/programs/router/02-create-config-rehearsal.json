@@ -1,0 +1,126 @@
+{
+  "accounts": [
+    {
+      "address": "GBj4Pe5A3RfeZ5KdNg3qGnunLhCdJfwjMabVz24Wtqjf",
+      "index": 0,
+      "role": "partner (config authority, fee claimer, leftover receiver)",
+      "signer": true,
+      "writable": true
+    },
+    {
+      "address": "FmJn5U4T4GKdAcvVrPvn8NvkKwbyXrNvDEmunBGwQbmu",
+      "index": 1,
+      "role": "HatDex DBC config (rehearsal)",
+      "signer": true,
+      "writable": true
+    },
+    {
+      "address": "11111111111111111111111111111111",
+      "index": 2,
+      "role": "System program",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "So11111111111111111111111111111111111111112",
+      "index": 3,
+      "role": "wrapped SOL mint",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "index": 4,
+      "role": "Meteora DBC program (also: no referral)",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "8Ks12pbrD6PXxfty1hVQiE9sc289zgU1zHkvXhrSdriF",
+      "index": 5,
+      "role": "DBC event authority",
+      "signer": false,
+      "writable": false
+    }
+  ],
+  "budget": {
+    "computeUnitLimit": 600000,
+    "loadedAccountsDataSizeLimit": 16777216,
+    "priorityFeeLamports": 10000,
+    "where": "the v1 message config"
+  },
+  "computeUnits": 31267,
+  "details": {
+    "note": "sent by the launch command, never relayed; payer and authority: the partner key (the owner key on mainnet)"
+  },
+  "failureLogsTail": null,
+  "feePayer": "GBj4Pe5A3RfeZ5KdNg3qGnunLhCdJfwjMabVz24Wtqjf",
+  "innerInstructions": [
+    {
+      "accounts": [
+        0,
+        1
+      ],
+      "dataHex": "0000000040285b0000000000180400000000000009600ca524f7b1b7d6ccb1c3973aa0330d1903da601cc9b5dee3c662b4cad149",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 0
+    },
+    {
+      "accounts": [
+        5
+      ],
+      "dataHex": "e445a52e51cb9a1da34a42bb77c31a90db5d45f70b4578d5956e8674114bea378524afbf3eb74b7ef11a8da97c1aef4c069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f00000000001e19eaae9e6c897be9ad6a9b75aa9374b228ce6cfae0b4d1f064a2c892b6f22d2e19eaae9e6c897be9ad6a9b75aa9374b228ce6cfae0b4d1f064a2c892b6f22d2809698000000000000000000000000000000000000000000000000000001010106006400002024815204000000caacb8b798f4660100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006010080c6a47e8d03000080c6a47e8d03000001000000006400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000001000000680b39436e7c9e0100000000000000002865054eb8ca2599d6145110ed130000",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "stackHeight": 2,
+      "topLevelIndex": 0
+    },
+    {
+      "accounts": [
+        5
+      ],
+      "dataHex": "e445a52e51cb9a1dd804a7a1258a7c80db5d45f70b4578d5956e8674114bea378524afbf3eb74b7ef11a8da97c1aef4c069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f00000000001e19eaae9e6c897be9ad6a9b75aa9374b228ce6cfae0b4d1f064a2c892b6f22d2e19eaae9e6c897be9ad6a9b75aa9374b228ce6cfae0b4d1f064a2c892b6f22d2809698000000000000000000000000000000000000000000000000000001010106006400002024815204000000caacb8b798f4660100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006010080c6a47e8d03000080c6a47e8d03000001000000006400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000001000000680b39436e7c9e0100000000000000002865054eb8ca2599d6145110ed13000000",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "stackHeight": 2,
+      "topLevelIndex": 0
+    }
+  ],
+  "instructions": [
+    {
+      "accounts": [
+        1,
+        0,
+        0,
+        3,
+        0,
+        2,
+        5,
+        4
+      ],
+      "dataHex": "c9cff3724b6f2fbd809698000000000000000000000000000000000000000000000000000001010106006400002024815204000000caacb8b798f4660100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006010080c6a47e8d03000080c6a47e8d03000001000000006400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000001000000680b39436e7c9e0100000000000000002865054eb8ca2599d6145110ed130000",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "programRole": "Meteora DBC program (also: no referral)"
+    }
+  ],
+  "kind": "launch",
+  "label": "local prototype (real components): LiteSVM 0.18.2, the hatdex_vault.so built here, Meteora DBC and DAMM v2, SPL Token, Token-2022 and the Associated Token program as dumped read-only from mainnet; no cluster was sent anything",
+  "landed": true,
+  "loadedAccountsBytes": 2327081,
+  "name": "create_config (rehearsal)",
+  "networkFeeLamports": 20000,
+  "operatorInAForeignInstruction": false,
+  "signers": [
+    {
+      "address": "GBj4Pe5A3RfeZ5KdNg3qGnunLhCdJfwjMabVz24Wtqjf",
+      "role": "partner (config authority, fee claimer, leftover receiver)"
+    },
+    {
+      "address": "FmJn5U4T4GKdAcvVrPvn8NvkKwbyXrNvDEmunBGwQbmu",
+      "role": "HatDex DBC config (rehearsal)"
+    }
+  ],
+  "sizeBytes": 616,
+  "statement": "no wallet appears in this transaction: its keys are HatDex's relayer, operator and vault, hats, a new mint, and program and pool accounts",
+  "version": 1,
+  "walletAndHatTogether": false
+}

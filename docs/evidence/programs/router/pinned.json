@@ -1,0 +1,306 @@
+{
+  "HYBRID_CREATE_TRANSACTIONS": {
+    "answer": 1,
+    "computeUnits": 170855,
+    "legacyLimit": 1232,
+    "signers": 4,
+    "sizeBytes": 1299,
+    "statement": "hybrid_create with a first buy fits one version-1 transaction with four signers (relayer, operator, hat, mint) and no lookup table",
+    "v1Limit": 4096
+  },
+  "accountSizesAndRents": {
+    "coinAccount (Token-2022 associated account for a coin of this config)": {
+      "bytes": 170,
+      "rent": 1513840
+    },
+    "creationLamports (what the hat pays to create a coin)": 8310880,
+    "dbcBaseVault": {
+      "bytes": 165,
+      "rent": 1488440
+    },
+    "dbcQuoteVault": {
+      "bytes": 165,
+      "rent": 1488440
+    },
+    "mint (Token-2022, with its metadata)": {
+      "bytes": 370,
+      "rent": 2529840
+    },
+    "virtualPool": {
+      "bytes": 424,
+      "rent": 2804160
+    },
+    "wrappedSolAccount": {
+      "bytes": 165,
+      "rent": 1488440
+    }
+  },
+  "curves": [
+    {
+      "dustBaseUnits": 1055,
+      "graduationMarketCapLamports": 400000000000,
+      "label": "main",
+      "liquidity": "109229165582845074882001606683428",
+      "marketCapAtGraduationLamports": "399999999999",
+      "marketCapAtStartLamports": "29999999999",
+      "method": "single segment from the start to the graduation square-root price; liquidity: doubling from 2^64, then bisection, each candidate a create_config simulated on the dumped DBC program; the largest accepted",
+      "migrationBaseThreshold": 214985168183336,
+      "programSimulations": 151,
+      "raiseLamports (migration_quote_threshold)": 85994066272,
+      "refusalAboveTheLargestLiquidity": "Program log: AnchorError thrown in programs/dynamic-bonding-curve/src/instructions/partner/create_config/process_create_config.rs:756. Error Code: InvalidTokenSupply. Error Number: 6020. Error Message: Invalid token supply.",
+      "sqrtGraduationPrice": "368934881474191016",
+      "sqrtStartPrice": "101036978416954570",
+      "startMarketCapLamports": 30000000000,
+      "swapBaseAmount": 785014831815609
+    },
+    {
+      "dustBaseUnits": 13018,
+      "graduationMarketCapLamports": 40000000000,
+      "label": "rehearsal",
+      "liquidity": "404147906766816884709252059718952",
+      "marketCapAtGraduationLamports": "39999999999",
+      "marketCapAtStartLamports": "29999999999",
+      "method": "single segment from the start to the graduation square-root price; liquidity: doubling from 2^64, then bisection, each candidate a create_config simulated on the dumped DBC program; the largest accepted",
+      "migrationBaseThreshold": 464101624288451,
+      "programSimulations": 155,
+      "raiseLamports (migration_quote_threshold)": 18564064288,
+      "refusalAboveTheLargestLiquidity": "Program log: AnchorError thrown in programs/dynamic-bonding-curve/src/instructions/partner/create_config/process_create_config.rs:756. Error Code: InvalidTokenSupply. Error Number: 6020. Error Message: Invalid token supply.",
+      "sqrtGraduationPrice": "116667453374270312",
+      "sqrtStartPrice": "101036978416954570",
+      "startMarketCapLamports": 30000000000,
+      "swapBaseAmount": 535898375698531
+    }
+  ],
+  "dammV2PoolDerivation": {
+    "poolOffsets": {
+      "liquidity": 360,
+      "sqrt_price": 456,
+      "token_a_mint": 168,
+      "token_a_vault": 232,
+      "token_b_mint": 200,
+      "token_b_vault": 264
+    },
+    "rule": "PDA of the DAMM v2 program, seeds [\"pool\", DAMM v2 config, the larger of (coin mint, wrapped SOL), the smaller], the mints compared as 32-byte big-endian strings; the DAMM v2 config is METEORA_DAMM_V2_MIGRATION_CONFIG for migration fee option 6",
+    "tokenVaults": "PDA of the DAMM v2 program, seeds [\"token_vault\", mint, pool]; token A is the coin, token B wrapped SOL",
+    "workedExample": {
+      "coinMint": "HqbEwJqJnyBKGmaW4i839jcYXHPdKMWdYs2tQgky4W9C",
+      "dammConfig": "A8gMrEPJkacWkcb3DGwtJwTe16HktSEfvwtuDh2MCtck",
+      "existsAfterMigration": true,
+      "larger": "HqbEwJqJnyBKGmaW4i839jcYXHPdKMWdYs2tQgky4W9C",
+      "owner": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
+      "pool": "2SahXypYrM46NMbTRN8DQQwsXf1Mifx6Jviu1DsvHbMG",
+      "size": 1112,
+      "tokenAVault": "Afi8P6ooqbaeYpAKPw4hgfR9Nm9W66FXuitc6AJ4ZwBj",
+      "tokenBVault": "BgshcypTca1pm4wQAnGQM1rt4Q8VwSTX7s6jBuki8TeK",
+      "wrappedSol": "So11111111111111111111111111111111111111112"
+    }
+  },
+  "graduatingRefusal": [
+    "Program log: AnchorError thrown in programs/dynamic-bonding-curve/src/instructions/swap/process_swap.rs:224. Error Code: PoolIsCompleted. Error Number: 6013. Error Message: Pool is completed.",
+    "Program dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN failed: custom program error: 0x177d"
+  ],
+  "label": "local prototype (real components): read from accounts the dumped mainnet programs wrote in LiteSVM",
+  "poolConfig": {
+    "checkedBy": "each value is asserted equal to what create_config was given (the_config_the_program_stores_is_the_one_built)",
+    "discriminatorHex": "1a6c0e7b74e6812b",
+    "offsetsAndValues": {
+      "activation_type": [
+        234,
+        1
+      ],
+      "collect_fee_mode": [
+        232,
+        0
+      ],
+      "creator_liquidity_percentage": [
+        242,
+        0
+      ],
+      "creator_migration_fee_percentage": [
+        248,
+        0
+      ],
+      "creator_permanent_locked_liquidity_percentage": [
+        241,
+        0
+      ],
+      "creator_trading_fee_percentage": [
+        245,
+        0
+      ],
+      "curve[0].liquidity": [
+        424,
+        "109229165582845074882001606683428"
+      ],
+      "curve[0].sqrt_price": [
+        408,
+        "368934881474191016"
+      ],
+      "enable_first_swap_with_min_fee": [
+        365,
+        1
+      ],
+      "fee_claimer": [
+        40,
+        "GBj4Pe5A3RfeZ5KdNg3qGnunLhCdJfwjMabVz24Wtqjf"
+      ],
+      "fixed_token_supply_flag": [
+        244,
+        1
+      ],
+      "leftover_receiver": [
+        72,
+        "GBj4Pe5A3RfeZ5KdNg3qGnunLhCdJfwjMabVz24Wtqjf"
+      ],
+      "migrated_collect_fee_mode": [
+        360,
+        0
+      ],
+      "migrated_dynamic_fee": [
+        361,
+        0
+      ],
+      "migrated_pool_fee_bps": [
+        362,
+        100
+      ],
+      "migration_base_threshold": [
+        272,
+        214985168183336
+      ],
+      "migration_fee_option": [
+        243,
+        6
+      ],
+      "migration_fee_percentage": [
+        247,
+        0
+      ],
+      "migration_option": [
+        233,
+        1
+      ],
+      "migration_quote_threshold": [
+        264,
+        85994066272
+      ],
+      "migration_sqrt_price": [
+        280,
+        "368934881472875847"
+      ],
+      "partner_liquidity_percentage": [
+        240,
+        0
+      ],
+      "partner_permanent_locked_liquidity_percentage": [
+        239,
+        100
+      ],
+      "pool_creation_fee": [
+        368,
+        0
+      ],
+      "pool_fees.base_fee.cliff_fee_numerator": [
+        104,
+        10000000
+      ],
+      "post_migration_token_supply": [
+        352,
+        1000000000000000
+      ],
+      "pre_migration_token_supply": [
+        344,
+        1000000000000000
+      ],
+      "quote_mint": [
+        8,
+        "So11111111111111111111111111111111111111112"
+      ],
+      "quote_token_flag": [
+        238,
+        0
+      ],
+      "sqrt_start_price": [
+        392,
+        "101036978416954570"
+      ],
+      "swap_base_amount": [
+        256,
+        785014831815609
+      ],
+      "token_decimal": [
+        235,
+        6
+      ],
+      "token_type": [
+        237,
+        1
+      ],
+      "token_update_authority": [
+        246,
+        1
+      ],
+      "version": [
+        236,
+        1
+      ]
+    },
+    "size": 1048
+  },
+  "programsLoaded": [
+    {
+      "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "bytes": 2326577,
+      "name": "dbc",
+      "sha256": "e2bfc853c1a1778dd8ee40ea9a0f3edf5587442360c57c685e7e3024ad0cad47"
+    },
+    {
+      "address": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
+      "bytes": 2174352,
+      "name": "damm_v2",
+      "sha256": "967ff9fb161eec2e62f66d2c899100739fb747c445f697b8625c86b31b9a2022"
+    },
+    {
+      "address": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "bytes": 1382016,
+      "name": "token_2022",
+      "sha256": "15a2e615a42e20f31714bbaaee43002ae6f1cda2e8d7118243117ab3c1342e2d"
+    },
+    {
+      "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "bytes": 108600,
+      "name": "token",
+      "sha256": "8190d3f7ceb6cb7a7a8d8924bff89f9f611e15ce1f806f2b6237f3311a98f697"
+    },
+    {
+      "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      "bytes": 105032,
+      "name": "associated_token",
+      "sha256": "6804554e69fd3a58caa191dc4a58f4c67223d30ca28ab8987f39fc18d2f7374d"
+    }
+  ],
+  "virtualPool": {
+    "checkedBy": "each address offset equals the account the creation passed; quote_reserve against EvtSwap2.quote_reserve_amount; is_migrated read 1 after the migration",
+    "discriminatorHex": "d5e005d16245775c",
+    "observed": {
+      "isMigratedAfterMigration": 1,
+      "migrationProgressAfterMigration": 3,
+      "migrationProgressWhenFull": 2,
+      "quoteReserveWhenFull": 85994066273
+    },
+    "offsets": {
+      "activation_point": 296,
+      "base_mint": 136,
+      "base_reserve": 232,
+      "base_vault": 168,
+      "config": 72,
+      "creator": 104,
+      "is_migrated": 305,
+      "migration_progress": 308,
+      "quote_reserve": 240,
+      "quote_vault": 200,
+      "sqrt_price": 280
+    },
+    "size": 424
+  }
+}

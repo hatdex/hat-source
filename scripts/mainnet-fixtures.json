@@ -1,0 +1,33 @@
+{
+  "about": "What scripts/fetch-mainnet-fixtures.mjs fetches, read-only, from mainnet: the programs a hybrid coin trades on and the accounts they need, with the size, sha256 and deploy slot each program had when packages/contracts/src/meteora.ts was frozen. A program that differs from this file was upgraded by Meteora: the contracts are checked again before the manifest is updated (the architect's alone).",
+  "readAt": "2026-11-28",
+  "slot": 475084259,
+  "programs": [
+    {
+      "name": "dbc",
+      "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "file": "dbc.so",
+      "bytes": 2326577,
+      "sha256": "e2bfc853c1a1778dd8ee40ea9a0f3edf5587442360c57c685e7e3024ad0cad47",
+      "lastDeploySlot": 457502600,
+      "upgradeAuthority": "JADaUV8kvDpDbJr55wxXJHVaBS3VCj8thZZHjfeuCVLd",
+      "programData": "HUfnSSiJxgspQm6C1rkqv6L3XgVtn7AESApgCQpCXCYh"
+    },
+    {
+      "name": "damm_v2",
+      "address": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
+      "file": "damm_v2.so",
+      "bytes": 2174352,
+      "sha256": "967ff9fb161eec2e62f66d2c899100739fb747c445f697b8625c86b31b9a2022",
+      "lastDeploySlot": 457080014,
+      "upgradeAuthority": "JADaUV8kvDpDbJr55wxXJHVaBS3VCj8thZZHjfeuCVLd",
+      "programData": "AUh8bm2XsMfex3KjYGcM3G4uBqUNSDw6HEhWaWMYnyPH"
+    }
+  ],
+  "accounts": [
+    { "name": "damm_v2_migration_config", "address": "A8gMrEPJkacWkcb3DGwtJwTe16HktSEfvwtuDh2MCtck" },
+    { "name": "dbc_pool_authority", "address": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM" },
+    { "name": "damm_v2_pool_authority", "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC" },
+    { "name": "wrapped_sol_mint", "address": "So11111111111111111111111111111111111111112" }
+  ]
+}

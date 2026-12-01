@@ -1,0 +1,687 @@
+{
+  "accounts": [
+    {
+      "address": "4D9zQEg2p3UzeYSjYWPzLptZG58sCfdHM1mmAK8njDg5",
+      "index": 0,
+      "role": "relayer",
+      "signer": true,
+      "writable": true
+    },
+    {
+      "address": "4tSU9XohSh5kYZxfUTjzvTcQzSxpNibpkX44ipkKXc71",
+      "index": 1,
+      "role": "hat (creator, coin A)",
+      "signer": true,
+      "writable": true
+    },
+    {
+      "address": "HqbEwJqJnyBKGmaW4i839jcYXHPdKMWdYs2tQgky4W9C",
+      "index": 2,
+      "role": "new mint (browser key, this signature only)",
+      "signer": true,
+      "writable": true
+    },
+    {
+      "address": "4QdJZm1zieRow2agLqwXE6iRVapkAGZ1bqVhcMBBhRQe",
+      "index": 3,
+      "role": "operator",
+      "signer": true,
+      "writable": false
+    },
+    {
+      "address": "2Qa3DpvPHAxFWVUCVcHvg5M9ZrigLvLT2wnfJHQ419Na",
+      "index": 4,
+      "role": "other",
+      "signer": false,
+      "writable": true
+    },
+    {
+      "address": "549ZhnAWakxAXoPNjZePmtRZ5JLtJEBxzKTk3MgrQJDd",
+      "index": 5,
+      "role": "DBC quote vault",
+      "signer": false,
+      "writable": true
+    },
+    {
+      "address": "65Jj5Gcq5f9EUX9YRRdPimsjxpSPMecZRhcRmSY7rAR6",
+      "index": 6,
+      "role": "DBC virtual pool",
+      "signer": false,
+      "writable": true
+    },
+    {
+      "address": "9mC8Aar37K6jGYFGsmTopF4iK93ebtjh8JJNPdDBi7BC",
+      "index": 7,
+      "role": "other",
+      "signer": false,
+      "writable": true
+    },
+    {
+      "address": "BiSG1CZTzmW87sw9Lz8EYQZ2cfBZvBNL7coKLzBWrkqc",
+      "index": 8,
+      "role": "DBC base vault",
+      "signer": false,
+      "writable": true
+    },
+    {
+      "address": "GVAvA2PuVz8ow9FdzghbqtLmwBRkSoL9QHkV2ZNvMyZ7",
+      "index": 9,
+      "role": "vault",
+      "signer": false,
+      "writable": true
+    },
+    {
+      "address": "11111111111111111111111111111111",
+      "index": 10,
+      "role": "System program",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "So11111111111111111111111111111111111111112",
+      "index": 11,
+      "role": "wrapped SOL mint",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "index": 12,
+      "role": "SPL Token program",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "index": 13,
+      "role": "Token-2022 program",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "index": 14,
+      "role": "Meteora DBC program (also: no referral)",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "83ySroiBd6znmhp6KM61ds8BfVaUhPvwcvTzaCPCc3tM",
+      "index": 15,
+      "role": "hatdex_vault event authority",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "8Ks12pbrD6PXxfty1hVQiE9sc289zgU1zHkvXhrSdriF",
+      "index": 16,
+      "role": "DBC event authority",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "9xfPtATV5QEARYzRM6jaz5XerP3cHvbv2bq2ccZ2GFdC",
+      "index": 17,
+      "role": "HatDex DBC config (main)",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      "index": 18,
+      "role": "Associated Token program",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM",
+      "index": 19,
+      "role": "DBC pool authority",
+      "signer": false,
+      "writable": false
+    },
+    {
+      "address": "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc",
+      "index": 20,
+      "role": "hatdex_vault program (also: no relayer)",
+      "signer": false,
+      "writable": false
+    }
+  ],
+  "budget": {
+    "computeUnitLimit": 600000,
+    "loadedAccountsDataSizeLimit": 16777216,
+    "priorityFeeLamports": 10000,
+    "where": "the v1 message config"
+  },
+  "computeUnits": 170855,
+  "details": {
+    "firstSwapWithoutTheInstructionsSysvar": "landed: the 15 accounts of DBC_SWAP2_ACCOUNTS suffice",
+    "fitsOneTransaction": {
+      "computeUnits": 170855,
+      "signers": 4,
+      "sizeBytes": 1299,
+      "v1Limit": 4096
+    },
+    "minimumOut": 31702287666556,
+    "money": {
+      "creationLamports": 8310880,
+      "firstBuy": {
+        "coinAccountRent": 1513840,
+        "quoteIn": 1000000000,
+        "wsolAccountRent": 1488440
+      },
+      "function": "hybridCreateMoney",
+      "hold": 1009854720,
+      "payHolder": {
+        "amount": 8310880,
+        "relayerFee": 0
+      },
+      "payWrapped": {
+        "amount": 1000000000,
+        "relayerFee": 1543840
+      },
+      "relayerFee": 30000,
+      "sweepRelayerFee": 1488440
+    },
+    "routerSimulationProblems": [],
+    "simulation": {
+      "coinDelta": "32022512794501",
+      "hatLamportsAfter": 0,
+      "hatLamportsBefore": 0,
+      "operatorDelta": "0",
+      "relayerDelta": "0",
+      "vaultDelta": "-1009854720"
+    },
+    "swapEvent": {
+      "amountLeft": 0,
+      "config": "9xfPtATV5QEARYzRM6jaz5XerP3cHvbv2bq2ccZ2GFdC",
+      "excludedFeeInputAmount": 990000000,
+      "includedFeeInputAmount": 1000000000,
+      "migrationThreshold": 85994066272,
+      "nextSqrtPrice": "104121132190849529",
+      "outputAmount": 32022512794501,
+      "pool": "65Jj5Gcq5f9EUX9YRRdPimsjxpSPMecZRhcRmSY7rAR6",
+      "protocolFee": 2000000,
+      "quoteReserveAmount": 990000000,
+      "tradeDirection": 1,
+      "tradingFee": 8000000
+    },
+    "swept": 0
+  },
+  "failureLogsTail": null,
+  "feePayer": "4D9zQEg2p3UzeYSjYWPzLptZG58sCfdHM1mmAK8njDg5",
+  "innerInstructions": [
+    {
+      "accounts": [
+        15
+      ],
+      "dataHex": "e445a52e51cb9a1df0c111eeeed281eb0039c07a96aac21eece2ffac8fd774f5b71e74430b2e2087dc3f731a24ad34d03860d07e00000000000000000000000000e903000000000000c48bc96661d6bedca03f26d4e8000000c086fd6a00000000",
+      "program": "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc",
+      "stackHeight": 2,
+      "topLevelIndex": 0
+    },
+    {
+      "accounts": [
+        1,
+        6
+      ],
+      "dataHex": "00000000c0c92a0000000000a80100000000000009600ca524f7b1b7d6ccb1c3973aa0330d1903da601cc9b5dee3c662b4cad149",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        1,
+        5
+      ],
+      "dataHex": "0000000038b6160000000000a50000000000000006ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a9",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        5,
+        11
+      ],
+      "dataHex": "12da63681f7286bcc806719e2c2b50a20157243bfc9668b11520bc53843edcdb08",
+      "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        1,
+        2
+      ],
+      "dataHex": "00000000700f1c0000000000ea0000000000000006ddf6e1ee758fde18425dbce46ccddab61afc4d83b90d27febdf928d8a18bfc",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        2
+      ],
+      "dataHex": "2700da63681f7286bcc806719e2c2b50a20157243bfc9668b11520bc53843edcdb08fa2d95d41100204bb53c3cba71c4a74ac3e8dd15cf518eb2687f79d402f73d07",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        2
+      ],
+      "dataHex": "1406da63681f7286bcc806719e2c2b50a20157243bfc9668b11520bc53843edcdb0800",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        1,
+        8
+      ],
+      "dataHex": "0000000038b6160000000000a50000000000000006ddf6e1ee758fde18425dbce46ccddab61afc4d83b90d27febdf928d8a18bfc",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        8,
+        2
+      ],
+      "dataHex": "12da63681f7286bcc806719e2c2b50a20157243bfc9668b11520bc53843edcdb08",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        2,
+        1,
+        2,
+        19
+      ],
+      "dataHex": "d2e11ea258b84d8d07000000546f7020486174030000004841542a00000068747470733a2f2f6861746465782e6578616d706c652f76312f6d657461646174612f30302e6a736f6e",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        1,
+        2
+      ],
+      "dataHex": "02000000c08a0a0000000000",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        2,
+        19
+      ],
+      "dataHex": "060c00",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        2,
+        1
+      ],
+      "dataHex": "d7e4a6e45464567b0000000000000000000000000000000000000000000000000000000000000000",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        2,
+        8,
+        19
+      ],
+      "dataHex": "070080c6a47e8d0300",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        2,
+        19
+      ],
+      "dataHex": "060000",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        16
+      ],
+      "dataHex": "e445a52e51cb9a1de432f655cb4286254b64ccd00e86a4e74dc967767073a858e967d9ae701397f8abd130af1dae3a61851fda4c9a3daede44edaa321ec733069a1edd4b722e73e5fac836c95efb94d339c07a96aac21eece2ffac8fd774f5b71e74430b2e2087dc3f731a24ad34d038fa2d95d41100204bb53c3cba71c4a74ac3e8dd15cf518eb2687f79d402f73d0701c086fd6a00000000",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "stackHeight": 2,
+      "topLevelIndex": 1
+    },
+    {
+      "accounts": [
+        2
+      ],
+      "dataHex": "150700",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 2
+    },
+    {
+      "accounts": [
+        0,
+        4
+      ],
+      "dataHex": "000000007019170000000000aa0000000000000006ddf6e1ee758fde18425dbce46ccddab61afc4d83b90d27febdf928d8a18bfc",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 2
+    },
+    {
+      "accounts": [
+        4
+      ],
+      "dataHex": "16",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 2
+    },
+    {
+      "accounts": [
+        4,
+        2
+      ],
+      "dataHex": "1239c07a96aac21eece2ffac8fd774f5b71e74430b2e2087dc3f731a24ad34d038",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 2
+    },
+    {
+      "accounts": [
+        11
+      ],
+      "dataHex": "150700",
+      "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "stackHeight": 2,
+      "topLevelIndex": 3
+    },
+    {
+      "accounts": [
+        0,
+        7
+      ],
+      "dataHex": "0000000038b6160000000000a50000000000000006ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a9",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 3
+    },
+    {
+      "accounts": [
+        7
+      ],
+      "dataHex": "16",
+      "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "stackHeight": 2,
+      "topLevelIndex": 3
+    },
+    {
+      "accounts": [
+        7,
+        11
+      ],
+      "dataHex": "1239c07a96aac21eece2ffac8fd774f5b71e74430b2e2087dc3f731a24ad34d038",
+      "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "stackHeight": 2,
+      "topLevelIndex": 3
+    },
+    {
+      "accounts": [
+        15
+      ],
+      "dataHex": "e445a52e51cb9a1df0c111eeeed281eb04822fa0e12141992cec1dd2ec342681144e7f2f291fb6a31df896ae04537e7aaf00ca9a3b00000000a08e170000000000e903000000000000c48bc96661d6bedc00e77398e8000000c086fd6a00000000",
+      "program": "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc",
+      "stackHeight": 2,
+      "topLevelIndex": 4
+    },
+    {
+      "accounts": [
+        7,
+        11,
+        5,
+        1
+      ],
+      "dataHex": "0c00ca9a3b0000000009",
+      "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "stackHeight": 2,
+      "topLevelIndex": 6
+    },
+    {
+      "accounts": [
+        8,
+        2,
+        4,
+        19
+      ],
+      "dataHex": "0c85fb7fd21f1d000006",
+      "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "stackHeight": 2,
+      "topLevelIndex": 6
+    },
+    {
+      "accounts": [
+        16
+      ],
+      "dataHex": "e445a52e51cb9a1d1b3c15d58aaabb934b64ccd00e86a4e74dc967767073a858e967d9ae701397f8abd130af1dae3a61851fda4c9a3daede44edaa321ec733069a1edd4b722e73e5fac836c95efb94d3010000ca9a3b0000000085fb7fd21f1d00008033023b0000000085fb7fd21f1d0000f9d9d8399ee97101000000000000000000127a000000000080841e0000000000000000000000000000ca9a3b00000000c086fd6a00000000",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "stackHeight": 2,
+      "topLevelIndex": 6
+    },
+    {
+      "accounts": [
+        16
+      ],
+      "dataHex": "e445a52e51cb9a1dbd4233a8265075994b64ccd00e86a4e74dc967767073a858e967d9ae701397f8abd130af1dae3a61851fda4c9a3daede44edaa321ec733069a1edd4b722e73e5fac836c95efb94d3010000ca9a3b000000007c4d9843d51c00000100ca9a3b000000008033023b00000000000000000000000085fb7fd21f1d0000f9d9d8399ee97101000000000000000000127a000000000080841e000000000000000000000000008033023b000000006051a50514000000c086fd6a00000000",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "stackHeight": 2,
+      "topLevelIndex": 6
+    },
+    {
+      "accounts": [
+        16
+      ],
+      "dataHex": "e445a52e51cb9a1dbb77f80dafff403f4b64ccd00e86a4e74dc967767073a858e967d9ae701397f8abd130af1dae3a61851fda4c9a3daede44edaa321ec733069a1edd4b722e73e5fac836c95efb94d30101000000ca9a3b0000000000ca9a3b0000000085fb7fd21f1d000085fb7fd21f1d000000127a000000000080841e00000000000000000000000000f9d9d8399ee9710100000000000000008033023b00000000c086fd6a00000000",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "stackHeight": 2,
+      "topLevelIndex": 6
+    },
+    {
+      "accounts": [
+        1,
+        0
+      ],
+      "dataHex": "0200000038b6160000000000",
+      "program": "11111111111111111111111111111111",
+      "stackHeight": 2,
+      "topLevelIndex": 8
+    },
+    {
+      "accounts": [
+        15
+      ],
+      "dataHex": "e445a52e51cb9a1dfe8a09c6c03da58739c07a96aac21eece2ffac8fd774f5b71e74430b2e2087dc3f731a24ad34d038000000000000000038b6160000000000e903000000000000c48bc96661d6bedc00e77398e8000000c086fd6a00000000",
+      "program": "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc",
+      "stackHeight": 2,
+      "topLevelIndex": 8
+    }
+  ],
+  "instructions": [
+    {
+      "accounts": [
+        3,
+        20,
+        9,
+        1,
+        15,
+        20
+      ],
+      "dataHex": "7712d841c0757adc0060d07e00000000000000000000000000e903000000000000c48bc96661d6bedc",
+      "program": "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc",
+      "programRole": "hatdex_vault program (also: no relayer)"
+    },
+    {
+      "accounts": [
+        17,
+        19,
+        1,
+        2,
+        11,
+        6,
+        8,
+        5,
+        1,
+        12,
+        13,
+        10,
+        16,
+        14
+      ],
+      "dataHex": "a976334e916edc9b07000000546f7020486174030000004841542a00000068747470733a2f2f6861746465782e6578616d706c652f76312f6d657461646174612f30302e6a736f6e",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "programRole": "Meteora DBC program (also: no referral)"
+    },
+    {
+      "accounts": [
+        0,
+        4,
+        1,
+        2,
+        10,
+        13
+      ],
+      "dataHex": "01",
+      "program": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      "programRole": "Associated Token program"
+    },
+    {
+      "accounts": [
+        0,
+        7,
+        1,
+        11,
+        10,
+        12
+      ],
+      "dataHex": "01",
+      "program": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      "programRole": "Associated Token program"
+    },
+    {
+      "accounts": [
+        3,
+        0,
+        9,
+        7,
+        15,
+        20
+      ],
+      "dataHex": "7712d841c0757adc0400ca9a3b00000000a08e170000000000e903000000000000c48bc96661d6bedc",
+      "program": "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc",
+      "programRole": "hatdex_vault program (also: no relayer)"
+    },
+    {
+      "accounts": [
+        7
+      ],
+      "dataHex": "11",
+      "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "programRole": "SPL Token program"
+    },
+    {
+      "accounts": [
+        19,
+        17,
+        6,
+        7,
+        4,
+        8,
+        5,
+        2,
+        11,
+        1,
+        13,
+        12,
+        14,
+        16,
+        14
+      ],
+      "dataHex": "414b3f4ceb5b5b8800ca9a3b000000007c4d9843d51c000001",
+      "program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+      "programRole": "Meteora DBC program (also: no referral)"
+    },
+    {
+      "accounts": [
+        7,
+        1,
+        1
+      ],
+      "dataHex": "09",
+      "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "programRole": "SPL Token program"
+    },
+    {
+      "accounts": [
+        1,
+        0,
+        9,
+        10,
+        15,
+        20
+      ],
+      "dataHex": "2817eaaf0e3d9ab138b6160000000000e903000000000000c48bc96661d6bedc",
+      "program": "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc",
+      "programRole": "hatdex_vault program (also: no relayer)"
+    }
+  ],
+  "kind": "hybrid_create",
+  "label": "local prototype (real components): LiteSVM 0.18.2, the hatdex_vault.so built here, Meteora DBC and DAMM v2, SPL Token, Token-2022 and the Associated Token program as dumped read-only from mainnet; no cluster was sent anything",
+  "landed": true,
+  "loadedAccountsBytes": 4208806,
+  "name": "hybrid_create with a first buy",
+  "networkFeeLamports": 30000,
+  "operatorInAForeignInstruction": false,
+  "signers": [
+    {
+      "address": "4D9zQEg2p3UzeYSjYWPzLptZG58sCfdHM1mmAK8njDg5",
+      "role": "relayer"
+    },
+    {
+      "address": "4tSU9XohSh5kYZxfUTjzvTcQzSxpNibpkX44ipkKXc71",
+      "role": "hat (creator, coin A)"
+    },
+    {
+      "address": "HqbEwJqJnyBKGmaW4i839jcYXHPdKMWdYs2tQgky4W9C",
+      "role": "new mint (browser key, this signature only)"
+    },
+    {
+      "address": "4QdJZm1zieRow2agLqwXE6iRVapkAGZ1bqVhcMBBhRQe",
+      "role": "operator"
+    }
+  ],
+  "sizeBytes": 1299,
+  "statement": "no wallet appears in this transaction: its keys are HatDex's relayer, operator and vault, hats, a new mint, and program and pool accounts",
+  "version": 1,
+  "walletAndHatTogether": false
+}

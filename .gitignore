@@ -1,0 +1,17 @@
+# build output
+target/
+.anchor/
+test-ledger/
+*.so
+
+# Meteora program dumps fetched by scripts/fetch-mainnet-fixtures.mjs
+.fixtures/
+
+# keys and local env
+.env
+.env.*
+*.pem
+*-keypair.json
+/keys/
+
+*.log

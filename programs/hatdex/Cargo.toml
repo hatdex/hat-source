@@ -1,0 +1,31 @@
+[package]
+name = "hatdex"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "HatDex exchange: coins confined to one permanent curve each, positions held by hats."
+
+[lib]
+# cdylib only: a "lib" target would disable LTO (docs/research/platform.md, gotcha 8).
+crate-type = ["cdylib"]
+name = "hatdex"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+anchor-debug = []
+custom-heap = []
+custom-panic = []
+
+[dependencies]
+anchor-lang = { version = "=1.2.2", features = ["event-cpi"] }
+
+[package.metadata.solana]
+tools-version = "v1.58"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

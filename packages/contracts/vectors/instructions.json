@@ -1,0 +1,180 @@
+{
+  "note": "data = discriminator (8) + Borsh args. u64 values are decimal strings.",
+  "hatdex": [
+    {
+      "name": "initialize_config",
+      "args": {
+        "admin": "CCVJ2SbLJn2J7rKMbDM5DBxTnar8rdcRHZfyTVC6v6ZF",
+        "feeRecipient": "6Dx2VFu5RU1Z7MrCnvU3DQ4e5ZAKEqXw4wUU4C4g8iC5",
+        "tradeFeeBps": 100,
+        "defaultVirtualQuote": "30000000000"
+      },
+      "data": "d07f1501c2bec446a661efcacc0d84fdf7a16efa54708286595c3d837a643d4c73f10a49d251767a4d9b9f3d74679ba5a7d73b62859f1a908b56f79d1b79be96080d49209ea51fee640000ac23fc06000000"
+    },
+    {
+      "name": "update_config (fee only)",
+      "args": {
+        "admin": null,
+        "feeRecipient": null,
+        "tradeFeeBps": 50,
+        "defaultVirtualQuote": null
+      },
+      "data": "1d9efcbf0a53db63000001320000"
+    },
+    {
+      "name": "update_config (everything)",
+      "args": {
+        "admin": "6Dx2VFu5RU1Z7MrCnvU3DQ4e5ZAKEqXw4wUU4C4g8iC5",
+        "feeRecipient": "CCVJ2SbLJn2J7rKMbDM5DBxTnar8rdcRHZfyTVC6v6ZF",
+        "tradeFeeBps": 200,
+        "defaultVirtualQuote": "60000000000"
+      },
+      "data": "1d9efcbf0a53db63014d9b9f3d74679ba5a7d73b62859f1a908b56f79d1b79be96080d49209ea51fee01a661efcacc0d84fdf7a16efa54708286595c3d837a643d4c73f10a49d251767a01c80001005847f80d000000"
+    },
+    {
+      "name": "create_coin",
+      "args": {
+        "coinId": "772a32303031045decdca5422a5d8ce9",
+        "name": "Top Hat",
+        "symbol": "HAT",
+        "uri": "http://127.0.0.1:4320/v1/metadata/00.json",
+        "metadataHash": "0fa52566cd44d5e960857fbb36680d1caee82cce499a02ff67f4d3914779537b",
+        "relayerFee": "10000"
+      },
+      "data": "d0552225ebb66f4e772a32303031045decdca5422a5d8ce907000000546f70204861740300000048415429000000687474703a2f2f3132372e302e302e313a343332302f76312f6d657461646174612f30302e6a736f6e0fa52566cd44d5e960857fbb36680d1caee82cce499a02ff67f4d3914779537b1027000000000000"
+    },
+    {
+      "name": "buy",
+      "args": {
+        "quoteIn": "500000000",
+        "minBaseOut": "16000000000000",
+        "relayerFee": "10000"
+      },
+      "data": "66063d1201daebea0065cd1d000000000000514a8d0e00001027000000000000"
+    },
+    {
+      "name": "sell",
+      "args": {
+        "baseIn": "16000000000000",
+        "minQuoteOut": "480000000",
+        "relayerFee": "10000"
+      },
+      "data": "33e685a4017f83ad0000514a8d0e000000389c1c000000001027000000000000"
+    },
+    {
+      "name": "withdraw_quote",
+      "args": {
+        "amount": "480000000",
+        "relayerFee": "10000"
+      },
+      "data": "d1d1b1f807699d4200389c1c000000001027000000000000"
+    },
+    {
+      "name": "collect_fees",
+      "args": {},
+      "data": "a498cf631eba13b6"
+    },
+    {
+      "name": "withdraw_quote_all",
+      "args": {
+        "relayerFee": "0"
+      },
+      "data": "510ddb3b60040a480000000000000000"
+    },
+    {
+      "name": "withdraw_quote_all (with a relayer fee)",
+      "args": {
+        "relayerFee": "10000"
+      },
+      "data": "510ddb3b60040a481027000000000000"
+    }
+  ],
+  "vault": [
+    {
+      "name": "initialize",
+      "args": {
+        "admin": "CCVJ2SbLJn2J7rKMbDM5DBxTnar8rdcRHZfyTVC6v6ZF",
+        "operator": "6GYpEnGugFp9QQrGMEbu4S6VU2VrHRypxmFNAVKkTjAY"
+      },
+      "data": "afaf6d1f0d989beda661efcacc0d84fdf7a16efa54708286595c3d837a643d4c73f10a49d251767a4e461e95acf11123e9b48fd30aa7f6fdfafd652e4ddc5a54a9ebdd87de722f91"
+    },
+    {
+      "name": "update_authorities (operator only)",
+      "args": {
+        "admin": null,
+        "operator": "CCVJ2SbLJn2J7rKMbDM5DBxTnar8rdcRHZfyTVC6v6ZF"
+      },
+      "data": "afe48912af46dca50001a661efcacc0d84fdf7a16efa54708286595c3d837a643d4c73f10a49d251767a"
+    },
+    {
+      "name": "deposit",
+      "args": {
+        "account": "Es1rtgpCrv9n55YEsWkhNwdUyxdAFE1AcqpttcMjahnK",
+        "amount": "1000000000"
+      },
+      "data": "f223c68952e1f2b6cdf7f1703a6811bfc3f73c3efb944ea42baea7ffafacd557ec529ed0bf909f6c00ca9a3b00000000"
+    },
+    {
+      "name": "return_funds",
+      "args": {
+        "amount": "1270000",
+        "relayerFee": "10000"
+      },
+      "data": "dc6877caba012d5af0601300000000001027000000000000"
+    },
+    {
+      "name": "sweep",
+      "args": {
+        "relayerFee": "1498440",
+        "reference": "3f2b8c1e5a474d099c6e0b1d2a3f4e5c",
+        "clientRef": "3f2b8c1e-5a47-4d09-9c6e-0b1d2a3f4e5c"
+      },
+      "data": "2817eaaf0e3d9ab148dd1600000000003f2b8c1e5a474d099c6e0b1d2a3f4e5c"
+    },
+    {
+      "name": "pay (fund_wrapped)",
+      "args": {
+        "kind": 4,
+        "amount": "500000000",
+        "relayerFee": "1498440",
+        "reference": "3f2b8c1e5a474d099c6e0b1d2a3f4e5c",
+        "clientRef": "3f2b8c1e-5a47-4d09-9c6e-0b1d2a3f4e5c"
+      },
+      "data": "7712d841c0757adc040065cd1d0000000048dd1600000000003f2b8c1e5a474d099c6e0b1d2a3f4e5c"
+    },
+    {
+      "name": "pay (fund_holder)",
+      "args": {
+        "kind": 0,
+        "amount": "501280000",
+        "relayerFee": "0",
+        "reference": "3f2b8c1e5a474d099c6e0b1d2a3f4e5c",
+        "clientRef": "3f2b8c1e-5a47-4d09-9c6e-0b1d2a3f4e5c"
+      },
+      "data": "7712d841c0757adc0000ede01d0000000000000000000000003f2b8c1e5a474d099c6e0b1d2a3f4e5c"
+    },
+    {
+      "name": "pay (withdrawal)",
+      "args": {
+        "kind": 1,
+        "amount": "1200000000",
+        "relayerFee": "10000",
+        "reference": "3f2b8c1e5a474d099c6e0b1d2a3f4e5c",
+        "clientRef": "3f2b8c1e-5a47-4d09-9c6e-0b1d2a3f4e5c"
+      },
+      "data": "7712d841c0757adc01008c86470000000010270000000000003f2b8c1e5a474d099c6e0b1d2a3f4e5c"
+    },
+    {
+      "name": "publish_reserves",
+      "args": {
+        "seq": "7",
+        "asOfSlot": "123456800",
+        "liabilitiesTotal": "990194321013",
+        "leafCount": 5,
+        "root": "2b31cd1fc68bc22746e1c392150fe7f911289f33c32c323988f05706b687d216",
+        "treasuryClaimed": "250000000"
+      },
+      "data": "2f05ad2f53426acd070000000000000020cd5b070000000075462e8ce6000000050000002b31cd1fc68bc22746e1c392150fe7f911289f33c32c323988f05706b687d21680b2e60e00000000"
+    }
+  ]
+}

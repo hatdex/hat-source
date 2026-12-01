@@ -1,0 +1,15 @@
+# Anchor workspace for the HatDex programs. There is no [toolchain] section on purpose:
+# it would make the Anchor CLI switch the machine's active Solana release.
+# Build and test with programs/scripts/build.sh and programs/scripts/verify.sh.
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+hatdex = "HatSsFUmSXSEpmpYTSeraUeAsahyurRouAdxb3k7m5Kc"
+hatdex_vault = "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"

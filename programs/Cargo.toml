@@ -1,0 +1,11 @@
+[workspace]
+members = ["hatdex", "hatdex-vault"]
+# The LiteSVM test crate is its own workspace: it builds on the host toolchain,
+# the programs build on platform-tools (see scripts/verify.sh).
+exclude = ["tests"]
+resolver = "2"
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1

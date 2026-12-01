@@ -1,0 +1,43 @@
+{
+  "note": "Program derived addresses for the ids in src/program/ids.ts. Computed with @solana/kit getProgramDerivedAddress.",
+  "hatdexProgram": "HatSsFUmSXSEpmpYTSeraUeAsahyurRouAdxb3k7m5Kc",
+  "vaultProgram": "HatVsBbuFH5T81iiw9U6qPVEC3JK9ijQV5NWJboX4PKc",
+  "config": {
+    "address": "CVHEQ2nbbivKfkRnLPZkRbXd6cLAgNPYeRCYSfxQLPF1",
+    "bump": 254
+  },
+  "eventAuthority": {
+    "address": "GnsDeMJRPGYMzBaTAP8NipuS1SSBvqNWGcCfLX2vaod1",
+    "bump": 255
+  },
+  "coinId": "772a32303031045decdca5422a5d8ce9",
+  "mint": {
+    "address": "4wY3cpCBMLUrwqHEZr5mjYMDQ3ifTykmL6t2YSkaXjnY",
+    "bump": 255
+  },
+  "market": {
+    "address": "EHEgWRriAfLsN1UTN93wcvbdUiJU23KsJev4JJciHzdr",
+    "bump": 255
+  },
+  "baseVault": {
+    "address": "yvtBiVRHeLXk9r58AY5Q8jQf1QBjWH25sqpiNtCaq4X",
+    "bump": 254
+  },
+  "hat": "zXTgT2qRpMfNQ4MmbCn3rcEJooHaSj7LjNyqtRKW885",
+  "position": {
+    "address": "5zGRo52eMwjPf6aM4TnuBy5i8SmktRVfu3rmDBSXtzu9",
+    "bump": 255
+  },
+  "vault": {
+    "address": "GVAvA2PuVz8ow9FdzghbqtLmwBRkSoL9QHkV2ZNvMyZ7",
+    "bump": 255
+  },
+  "reserves": {
+    "address": "5737me4wH4U4id6G4kpTk1agMDB125rcNyPGkmji1hGY",
+    "bump": 255
+  },
+  "vaultEventAuthority": {
+    "address": "83ySroiBd6znmhp6KM61ds8BfVaUhPvwcvTzaCPCc3tM",
+    "bump": 254
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "budgetsInTheV1MessageConfigOnly": "landed, 91975 compute units, fee 25000",
+  "computeBudgetInstructionsAndConfig": "landed, 92425 compute units, fee 25000",
+  "computeBudgetInstructionsOnly": "refused: MaxLoadedAccountsDataSizeExceeded",
+  "label": "local prototype (real components): LiteSVM 0.18.2 runtime, solana-message 4.6.0 v1 messages"
+}
