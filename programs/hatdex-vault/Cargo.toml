@@ -3,6 +3,7 @@ name = "hatdex-vault"
 version = "0.1.0"
 edition = "2021"
 publish = false
+license = "MIT"
 description = "HatDex vault: users' pooled SOL, paid out only on the operator's signature, and the proof-of-reserves statements. Local prototype."
 
 [lib]

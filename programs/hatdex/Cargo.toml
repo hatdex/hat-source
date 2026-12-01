@@ -3,6 +3,7 @@ name = "hatdex"
 version = "0.1.0"
 edition = "2021"
 publish = false
+license = "MIT"
 description = "HatDex exchange: coins confined to one permanent curve each, positions held by hats."
 
 [lib]

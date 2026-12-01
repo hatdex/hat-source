@@ -3,6 +3,7 @@ name = "hatdex-program-tests"
 version = "0.1.0"
 edition = "2021"
 publish = false
+license = "MIT"
 description = "LiteSVM tests on the built bytes of the HatDex programs."
 
 # Its own workspace: built on the host toolchain, not platform-tools.

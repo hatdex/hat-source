@@ -178,4 +178,4 @@ Each sequence was measured in the format it is sent in: version 1 with both comp
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the authors.
+[MIT](LICENSE).
